@@ -151,6 +151,16 @@
 - **Pitfall:** Don't just copy solutions—understand the underlying concepts (closures for bind, iteration patterns for array methods).
 - **Exercise:** Implement `Function.prototype.bind` and explain how it uses closures to preserve context.
 
+**[ebat.dev](https://www.ebat.dev)** (Free)  
+*Why:* Comprehensive free frontend interview preparation platform covering JavaScript questions, coding challenges, React problems, and system design.  
+*How to Use:*
+- **Study Plan:** Once your basics are good, start with company-wise / topic-wise questions for free.
+- **[JavaScript Questions](https://www.ebat.dev/frontend/javascript/questions):** Core JavaScript concepts, closures, event loop, promises, and async patterns.
+- **[JavaScript Challenges](https://www.ebat.dev/frontend/javascript/challenges):** Hands-on coding problems to practice JavaScript fundamentals.
+- **[React Challenges](https://www.ebat.dev/frontend/react/challenges):** React-specific problems and component patterns.
+- **[System Design HLD](https://www.ebat.dev/frontend/systemdesign/hld):** High-level system design for frontend architectures.
+- **[System Design LLD](https://www.ebat.dev/frontend/systemdesign/lld):** Low-level design for reusable components (Accordion, Calculator, Star Rating, Theme Changer).
+
 ### Critical Concepts for Interviews
 
 | Concept | What to Memorize | Interview Explanation Template |
