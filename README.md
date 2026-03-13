@@ -751,6 +751,13 @@ def bfs(root):
 - **Study Plan:** Read 1 case study/day. Focus on RADIO framework (Requirements, Architecture, Data Model, Interface, Optimizations).
 - **Interview:** Start with clarifying questions—scale, devices, offline support, real-time needs.
 
+**[FrontendAtlas System Design Blueprint](https://frontendatlas.com/guides/system-design-blueprint/framework)**
+*Why:*: Public frontend system design guide with a reusable 5-step structure for clarifying requirements, choosing architecture, and discussing trade-offs clearly.
+*How to Use:*
+-  **Study Plan:** Read the framework before mock interviews, then reuse it for 3-5 common prompts.
+- **Interview Gold:** Helps structure answers around requirements, architecture, data model, interface, and optimizations.
+- **Exercise:** Take one prompt (for example, news feed, analytics dashboard, or autocomplete) and answer it in 10-15 minutes using the framework.
+
 **[Frontend at Scale](https://frontendatscale.com/)**  
 *Why:* Newsletter and articles on frontend architecture, scaling, and design patterns by Maxi Ferreira (Staff Engineer at Google Chrome).  
 *How to Use:*
