@@ -1,3 +1,8 @@
+> **CrackIt Dev** · Frontend system design practice with RADIO
+>
+> Practice the Email Client loop free: [crackitdev.com/practice/email-client/practice](https://www.crackitdev.com/practice/email-client/practice)
+> Playbook and 20 prompts: [frontend-system-design](https://github.com/crackit-dev/frontend-system-design)
+
 # Frontend Interview & Learning Kit 🚀
 
 **Your complete guide to mastering frontend interviews—curated resources, proven strategies, and projects ideas.**
