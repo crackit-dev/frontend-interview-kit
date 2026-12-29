@@ -1,6 +1,6 @@
 > **CrackIt Dev** · Frontend system design practice with RADIO
 >
-> Practice the Email Client loop free: [crackitdev.com/practice/email-client/practice](https://www.crackitdev.com/practice/email-client/practice)
+> Practice the Email Client loop free: [crackitdev.com/practice/email-client/practice](https://www.crackitdev.com/practice/email-client/practice?utm_source=github&utm_medium=organic&utm_campaign=dist-30d&utm_content=kit-readme)
 > Playbook and 20 prompts: [frontend-system-design](https://github.com/crackit-dev/frontend-system-design)
 
 # Frontend Interview & Learning Kit 🚀
